@@ -620,6 +620,9 @@ Rate Limiting is a critical resilience pattern that protects microservices from 
 </br>
 <img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/ec393279-f458-40ec-9d14-500dee95d34c" />
 </br>
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/fdacbf87-d49d-4d50-af7d-a7021c416cce" />
+</br>
+<img width="940" height="529" alt="image" src="https://github.com/user-attachments/assets/c5ebe17e-175b-4915-af12-b08cf24124ef" />
 
 
  
